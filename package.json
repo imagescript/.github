@@ -2,7 +2,13 @@
   "name": "imagescript-org-profile",
   "private": true,
   "type": "module",
-  "scripts": { "build": "node scripts/build.mjs" },
-  "engines": { "node": ">=22.13" },
-  "dependencies": { "imagescript": "^4.2.1" }
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "imagescript": "^4.4.2"
+  }
 }
